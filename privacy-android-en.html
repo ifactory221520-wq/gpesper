@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GP Esper (Android) Privacy Policy</title>
+<style>
+:root{color-scheme:light dark}
+body{margin:0;padding:32px 20px 80px;font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans",system-ui,sans-serif;
+     line-height:1.9;color:#1a1a1f;background:#fff;-webkit-font-smoothing:antialiased}
+@media (prefers-color-scheme:dark){body{color:#eee;background:#111}}
+main{max-width:42rem;margin:0 auto}
+h1{font-size:1.5rem;margin:0 0 4px}
+.sub{color:#777;margin:0 0 32px}
+h2{font-size:1.05rem;margin:32px 0 8px;padding-top:24px;border-top:1px solid #8883}
+p,li{font-size:.95rem}
+a{color:#0064d2}
+footer{margin-top:48px;color:#777;font-size:.8rem}
+</style>
+</head>
+<body>
+<main>
+<h1>Privacy Policy</h1>
+<p class="sub">GP Esper for Android / Last updated December 26, 2026</p>
+<p><a href="privacy-android.html" lang="ja">日本語版</a></p>
+
+<p>This policy explains how GP Esper (“the app”) handles your information. It covers the Android version, which differs in some ways from the iOS version.
+This is a translation of the Japanese policy.</p>
+
+<h2>1. What the developer collects</h2>
+<p><strong>The app never sends your information to the developer automatically.</strong>
+Only if you email feedback, we receive your email address, your message, the app version, Android version and phone model, and use them to reply and look into problems.
+The app has no function that sends information to a developer server, and it contains no third-party advertising or analytics components.
+It uses Google Play components for purchases and ratings, and Google sign-in components for cloud backup.
+The Google Play purchase component may send information about how it is working to Google.</p>
+
+<h2>2. What is saved on your phone</h2>
+<p>To improve its predictions, the app saves the following <strong>on your phone</strong>. None of it is sent to the developer.</p>
+<ul>
+<li>The date, time and day of the week you opened apps</li>
+<li>The package names and display names of the apps you opened</li>
+<li>Approximate location (latitude and longitude rounded to about 11 meters)</li>
+<li>Movement (such as walking or riding), and whether a device is connected and its name (such as headphones or a car)</li>
+<li>App order, categories and settings</li>
+</ul>
+
+<h2>2-2. Your phone’s own backup</h2>
+<p>If Android backup is on, the information the app saves on your phone (<strong>including approximate location</strong>)
+may also be stored in <strong>your own Google account</strong>. This is a feature of Android, and nothing is sent to the developer.</p>
+<p>Backed-up information may be restored automatically when you reinstall the app or move to a new phone.
+If you don’t want it included, turn off backup in your phone’s settings. You can delete existing backups in your Google backup settings.</p>
+
+<h2>2-3. Cloud backup and sync (optional)</h2>
+<p>Only if you turn on Cloud backup in Settings, the app saves what it has learned to a space reserved for the app in
+<strong>your own Google Drive</strong>. It is off by default.
+The app communicates only with Google. <strong>Nothing is sent to the developer, and the developer cannot see it.</strong></p>
+<ul>
+<li>What is saved: when you opened apps, which apps you opened, movement, names of connected devices, app order, categories, prediction tuning, your streak, names you gave to apps, location accuracy (not the location itself), the model name of the phone, and a number made by the app to tell your phones apart</li>
+<li>Approximate location is saved only if you choose it separately. It is not saved by default. Anyone who can sign in to your Google account may be able to see saved locations. If you stop including it, the app also deletes the backups that contain locations</li>
+<li>Locations saved with a passphrase in an earlier version (1.1.0) stay unreadable without that passphrase and are replaced when you choose again in the new version. You need the passphrase to restore them</li>
+<li>The only permission the app asks Google for is to read and write this reserved space. It cannot see your other files in Drive</li>
+</ul>
+<p>If you turn on sync, the app also reads what your other Android phones saved, combines it with what is on this phone, and uses it for predictions.
+This applies only to phones signed in to the same Google account with sync turned on. Approximate location is combined only if you chose to include it on both phones.
+If you choose “Delete everywhere”, the app saves a marker (only the time of deletion) in the same space so that your other phones delete their copies the next time they sync. The marker is removed after about 90 days as the app syncs.</p>
+<p>You can delete the backup anytime from Cloud backup in Settings. Turning it off does not delete what was already saved.
+You can also remove the app’s access in your Google account settings.</p>
+<p>Information the app receives from Google Drive is used only to back up and restore your data, and to sync it between your phones if you turn sync on.
+It is not used for advertising and is not given to third parties.
+The app’s use of this information follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+<h2>3. The list of apps on your phone</h2>
+<p>To know which apps to show, the app looks at the list of apps that appear in your phone’s launcher, using Android’s <code>&lt;queries&gt;</code>.
+<strong>It does not use the permission to query all packages (QUERY_ALL_PACKAGES).</strong>
+The list is never sent to the developer. App names and order are saved on your phone and are covered by section 2-2.</p>
+
+<h2>4. Location</h2>
+<p>Location is used only to move the apps you often use at a place toward the front.</p>
+<p><strong>Background location</strong> is used to keep the home screen widget up to date while you are not using the app.
+Coordinates are rounded to about 11 meters, saved on your phone and never sent to the developer (see section 2-2 for your phone’s own backup).</p>
+<p>You can stop location use anytime in your phone’s settings. The app will then use only the time and day.
+If you do not allow background location, the app still works, but the widget’s order is updated only when you open the app.</p>
+
+<h2>5. Notification access (optional)</h2>
+<p>Only if you choose Notification badges in Settings, the app uses Android’s notification access to count which apps have notifications. It is off by default.</p>
+<p>The app handles <strong>only the number of notifications for each app</strong>. It does not read, save or send their titles or contents.
+The numbers are saved on your phone (section 2-2 applies) and are erased when you set badges to Off for both the app and the widget.</p>
+<p>You can remove this permission anytime in your phone’s settings (notification access).</p>
+
+<h2>5-2. Usage access (optional)</h2>
+<p>Only if you turn on “Learn from home screen launches too” in Settings, the app uses Android’s usage access so that apps you open outside GP Esper,
+such as from your home screen or app list, can also be used for predictions. It is off by default.</p>
+<p>The app reads <strong>only which app was opened and when</strong>, and only after you turn this on. It does not read what you view or type in other apps.
+What it reads is saved on your phone in the same way as section 2 and is never sent to the developer (section 2-2 applies).</p>
+<p>When you turn it off, you can also delete what was learned this way. You can remove this permission anytime in your phone’s settings (usage access).</p>
+
+<h2>6. Deleting and exporting your information</h2>
+<p>You can do the following anytime in the app’s settings.</p>
+<ul>
+<li><strong>Delete location history only</strong> (when and which apps you opened is kept)</li>
+<li>Delete only what was learned from your home screen and elsewhere (when you turn off 5-2)</li>
+<li>Delete everything the app has learned</li>
+<li>Export the saved data to see what it contains</li>
+</ul>
+<p>Uninstalling the app also deletes what was saved on your phone.
+These actions delete only what is on your phone. Copies in your phone’s own backup (section 2-2) in cloud backup and on your other synced phones (section 2-3) may remain.
+You can delete the cloud backup from Cloud backup in Settings. Files you save with “Export to a file” are yours to manage and delete.</p>
+
+<h2>7. Sharing with third parties</h2>
+<p>We do not give your information to any third party, including advertising and analytics companies.
+Cloud backup saves to your own Google Drive (section 2-3).</p>
+
+<h2>8. Payments</h2>
+<p>The app and all widgets are free. Automatic cloud backup and sync are a one-time purchase. There is no subscription.
+If a 30-day trial started in an earlier version, you can use automatic backup for the days that remain.</p>
+<p>Purchases are handled by Google Play. The app does not obtain or save payment information such as your card number, name or address.
+It receives only the purchase status and an identifier used to confirm the purchase.</p>
+<p><strong>Buying does not delete anything the app has learned, your apps or your layout.</strong></p>
+<p>After you have used the app for a while, it may show a Google Play screen asking you to rate it.
+Ratings and reviews go directly to Google Play. The app does not receive them, but the developer can read ratings and reviews posted on Google Play.</p>
+
+<h2>9. Children</h2>
+<p>The app never automatically sends information about its users, including children, to the developer.</p>
+
+<h2>10. Changes to this policy</h2>
+<p>If this policy changes, we will update this page. We will also let you know in the app about important changes.</p>
+
+<h2>11. Contact</h2>
+<p><a href="mailto:i_factory221520@icloud.com">i_factory221520@icloud.com</a></p>
+
+<footer>GP Esper — i_factory</footer>
+</main>
+</body>
+</html>
